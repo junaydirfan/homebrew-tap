@@ -1,8 +1,8 @@
 class Hark < Formula
   desc "Lean terminal podcast player for any public RSS feed"
   homepage "https://github.com/junaydirfan/hark"
-  url "https://github.com/junaydirfan/hark/releases/download/v0.1.10/hark-macos-arm64.tar.gz"
-  sha256 "5132cb981c2d6a69a09ffc046e6e1b52ef7ca3b07e45b28abc79bc8ae973fbc7"
+  url "https://github.com/junaydirfan/hark/releases/download/v0.1.11/hark-macos-arm64.tar.gz"
+  sha256 "699aa1e10e61fc5e9800bb5150c4a99a5e504461086486459e6748e82c5ae0ec"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
