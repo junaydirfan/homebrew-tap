@@ -1,8 +1,8 @@
 class Trill < Formula
   desc "Lean terminal Spotify client that plays through Spotify's own player"
   homepage "https://github.com/junaydirfan/trill"
-  url "https://github.com/junaydirfan/trill/releases/download/v0.11.0/trill-macos-arm64.tar.gz"
-  sha256 "f4bfa929e26a537297fdfd325a8544921caca91a9c2637effb48436c9d1a5179"
+  url "https://github.com/junaydirfan/trill/releases/download/v0.11.1/trill-macos-arm64.tar.gz"
+  sha256 "2dd23e8bb3250ab16c426c699d1f394476c27add165f66aff12e6d1bbb8a7b90"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
